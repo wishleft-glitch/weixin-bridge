@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weixin Bridge"
+  short_description: "Send WeChat messages and recover the local bridge."
+  default_prompt: "Use $weixin-bridge to send a WeChat notification or recover the local WeChat bridge on this machine."
