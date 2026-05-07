@@ -1,0 +1,6 @@
+assets/project-template/prototype/.cache/
+assets/project-template/prototype/raw-live-app.json
+assets/project-template/prototype/generated-live-app-report.json
+assets/project-template/prototype/standalone-report.html
+assets/project-template/prototype/*standalone-report.html
+assets/project-template/prototype/__script_*.js

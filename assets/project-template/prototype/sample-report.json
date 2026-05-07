@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "report_id": "P001-2026-04-08-vs-2026-04-01_2026-04-07",
+    "report_name": "效果投放双日期分渠道报表",
+    "generated_at": "2026-04-10T10:30:00+08:00",
+    "version": "v0.2"
+  },
+  "inputs": {
+    "project": "P001",
+    "dept": 1,
+    "client_types": [],
+    "report_range": {
+      "since": "2026-04-08",
+      "until": "2026-04-08",
+      "label": "2026/4/8"
+    },
+    "compare_range": {
+      "since": "2026-04-01",
+      "until": "2026-04-07",
+      "label": "2026/4/1-2026/4/7"
+    }
+  },
+  "ui": {
+    "global_tabs": [
+      { "key": "exclude_return_cost", "label": "不含返货" },
+      { "key": "include_return_cost", "label": "含返货" }
+    ],
+    "channel_tags": [
+      { "key": "oe", "label": "巨量引擎" },
+      { "key": "tx", "label": "广点通" },
+      { "key": "ks", "label": "快手" },
+      { "key": "bilibili", "label": "Bilibili" }
+    ]
+  },
+  "navigation": [
+    {
+      "group_id": "overview",
+      "group_label": "总览",
+      "items": [
+        { "section_id": "overall_summary", "label": "一、整体数据" },
+        { "section_id": "buying_vs_aplus", "label": "二、效果买量与A+" },
+        { "section_id": "performance_buying_by_os", "label": "三、效果买量分端数据" },
+        { "section_id": "channel_breakdown", "label": "四、分渠道数据" },
+        { "section_id": "channel_os_breakdown", "label": "五、分渠道分端数据" },
+        { "section_id": "channel_tabs", "label": "六、渠道切换页" }
+      ]
+    },
+    {
+      "group_id": "future_modules",
+      "group_label": "后续模块",
+      "items": [
+        { "section_id": "future_module_1", "label": "待定模块一" },
+        { "section_id": "future_module_2", "label": "待定模块二" }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "section_id": "overall_summary",
+      "section_type": "summary_cards",
+      "title": "一、整体数据",
+      "follow_global_tab": true,
+      "follow_channel_tag": false,
+      "visible": true,
+      "data": {
+        "summary_block": {
+          "caliber_key": "exclude_return_cost",
+          "text": "04-08 消耗111.3万，转化数15322，转化成本73，ROI-1 7.3%，LTV-1 5.3，新增率60.0%。"
+        },
+        "tabs": [
+          {
+            "key": "exclude_return_cost",
+            "label": "不含返货",
+            "cards": [
+              { "key": "total_cost", "label": "总消耗", "display_value": "111.3万", "compare_display": "-4.0%" },
+              { "key": "total_device", "label": "总转化数", "display_value": "15,322", "compare_display": "-5.1%" },
+              { "key": "cpa", "label": "转化成本", "display_value": "73", "compare_display": "+1.1%" },
+              { "key": "roi1", "label": "ROI-1", "display_value": "7.3%", "compare_display": "-2.4pp" },
+              { "key": "ltv1", "label": "LTV-1", "display_value": "5.3", "compare_display": "-23.9%" },
+              { "key": "new_rate", "label": "新增率", "display_value": "60.0%", "compare_display": "+1.2pp" }
+            ]
+          },
+          {
+            "key": "include_return_cost",
+            "label": "含返货",
+            "cards": [
+              { "key": "total_cost", "label": "总消耗", "display_value": "119.5万", "compare_display": "-3.1%" },
+              { "key": "total_device", "label": "总转化数", "display_value": "15,322", "compare_display": "-5.1%" },
+              { "key": "cpa", "label": "转化成本", "display_value": "78", "compare_display": "+2.0%" },
+              { "key": "roi1", "label": "ROI-1", "display_value": "6.8%", "compare_display": "-1.9pp" },
+              { "key": "ltv1", "label": "LTV-1", "display_value": "5.3", "compare_display": "-23.9%" },
+              { "key": "new_rate", "label": "新增率", "display_value": "60.0%", "compare_display": "+1.2pp" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section_id": "buying_vs_aplus",
+      "section_type": "dual_panel_table",
+      "title": "二、效果买量与A+",
+      "follow_global_tab": true,
+      "follow_channel_tag": false,
+      "visible": true,
+      "data": {
+        "panels_by_tab": [
+          {
+            "tab_key": "exclude_return_cost",
+            "panels": [
+              {
+                "key": "performance_buying",
+                "title": "效果买量",
+                "cost_share_display": "83.3%",
+                "rows": [
+                  { "label": "对比期", "date_label": "2026/4/1-2026/4/7", "metrics": { "cost": "96.7万", "total_device": "11,848", "cpa": "81.6", "roi1": "8.9%", "ltv1": "7.3", "new_rate": "45.1%", "retain2_rate": "18.8%" } },
+                  { "label": "统计期", "date_label": "2026/4/8", "metrics": { "cost": "92.7万", "total_device": "11,414", "cpa": "81.2", "roi1": "6.7%", "ltv1": "5.5", "new_rate": "43.8%", "retain2_rate": "17.6%" } },
+                  { "label": "对比", "date_label": "对比", "metrics": { "cost": "-4.1%", "total_device": "-3.6%", "cpa": "-0.5%", "roi1": "-24.7%", "ltv1": "-25.0%", "new_rate": "-2.9%", "retain2_rate": "-6.4%" } }
+                ]
+              },
+              {
+                "key": "aplus",
+                "title": "A+",
+                "cost_share_display": "16.7%",
+                "rows": [
+                  { "label": "对比期", "date_label": "2026/4/1-2026/4/7", "metrics": { "cost": "19.2万", "total_device": "4,294", "cpa": "44.7", "roi1": "13.7%", "ltv1": "6.1", "new_rate": "3.0%", "retain2_rate": "1.9%" } },
+                  { "label": "统计期", "date_label": "2026/4/8", "metrics": { "cost": "18.6万", "total_device": "3,908", "cpa": "48.0", "roi1": "10.2%", "ltv1": "4.9", "new_rate": "2.6%", "retain2_rate": "1.6%" } },
+                  { "label": "对比", "date_label": "对比", "metrics": { "cost": "-3.3%", "total_device": "-9.0%", "cpa": "+6.3%", "roi1": "-25.5%", "ltv1": "-20.6%", "new_rate": "-13.3%", "retain2_rate": "-15.8%" } }
+                ]
+              }
+            ]
+          },
+          {
+            "tab_key": "include_return_cost",
+            "panels": [
+              {
+                "key": "performance_buying",
+                "title": "效果买量",
+                "cost_share_display": "82.1%",
+                "rows": [
+                  { "label": "对比期", "date_label": "2026/4/1-2026/4/7", "metrics": { "cost": "102.5万", "total_device": "11,848", "cpa": "86.5", "roi1": "8.4%", "ltv1": "7.3", "new_rate": "45.1%", "retain2_rate": "18.8%" } },
+                  { "label": "统计期", "date_label": "2026/4/8", "metrics": { "cost": "98.8万", "total_device": "11,414", "cpa": "86.6", "roi1": "6.3%", "ltv1": "5.5", "new_rate": "43.8%", "retain2_rate": "17.6%" } },
+                  { "label": "对比", "date_label": "对比", "metrics": { "cost": "-3.6%", "total_device": "-3.6%", "cpa": "+0.1%", "roi1": "-25.0%", "ltv1": "-25.0%", "new_rate": "-2.9%", "retain2_rate": "-6.4%" } }
+                ]
+              },
+              {
+                "key": "aplus",
+                "title": "A+",
+                "cost_share_display": "17.9%",
+                "rows": [
+                  { "label": "对比期", "date_label": "2026/4/1-2026/4/7", "metrics": { "cost": "22.3万", "total_device": "4,294", "cpa": "51.9", "roi1": "11.8%", "ltv1": "6.1", "new_rate": "3.0%", "retain2_rate": "1.9%" } },
+                  { "label": "统计期", "date_label": "2026/4/8", "metrics": { "cost": "21.5万", "total_device": "3,908", "cpa": "55.0", "roi1": "8.8%", "ltv1": "4.9", "new_rate": "2.6%", "retain2_rate": "1.6%" } },
+                  { "label": "对比", "date_label": "对比", "metrics": { "cost": "-3.6%", "total_device": "-9.0%", "cpa": "+6.0%", "roi1": "-25.4%", "ltv1": "-20.6%", "new_rate": "-13.3%", "retain2_rate": "-15.8%" } }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "section_id": "performance_buying_by_os",
+      "section_type": "table",
+      "title": "三、效果买量分端数据",
+      "follow_global_tab": false,
+      "follow_channel_tag": false,
+      "visible": true,
+      "data": {
+        "fixed_caliber": "include_return_cost",
+        "columns": ["投放日期", "操作系统", "消耗", "消耗占比", "转化数", "转化成本", "ROI-1", "ROI-7", "LTV-1", "LTV-7", "新增率", "次留率"],
+        "rows": [
+          ["对比期", "iOS", "38.1万", "37.2%", "4,096", "93.0", "7.2%", "10.6%", "6.7", "9.8", "41.5%", "20.1%"],
+          ["对比期", "安卓", "64.4万", "62.8%", "7,752", "83.1", "9.1%", "13.8%", "7.6", "11.5", "46.9%", "18.1%"],
+          ["统计期", "iOS", "35.7万", "36.1%", "3,952", "90.3", "6.1%", "9.0%", "5.5", "8.1", "40.0%", "18.5%"],
+          ["统计期", "安卓", "63.1万", "63.9%", "7,462", "84.6", "6.4%", "9.8%", "5.4", "8.3", "45.8%", "17.1%"]
+        ]
+      }
+    },
+    {
+      "section_id": "channel_breakdown",
+      "section_type": "table",
+      "title": "四、分渠道数据",
+      "follow_global_tab": false,
+      "follow_channel_tag": false,
+      "visible": true,
+      "data": {
+        "fixed_caliber": "include_return_cost",
+        "columns": ["投放日期", "手游渠道", "消耗", "消耗占比", "转化数", "转化数占比", "转化成本", "ROI-1", "ROI-7", "LTV-1", "LTV-7", "新增率", "次留率", "消耗变化", "消耗占比变化", "转化数变化", "转化数占比变化", "转化成本变化", "ROI-1变化", "ROI-7变化", "LTV-1变化", "LTV-7变化", "新增率变化", "次留率变化"],
+        "rows": [
+          ["对比期", "巨量引擎", "55.0万", "44.9%", "6,420", "39.9%", "85.7", "8.4%", "12.5%", "7.2", "10.8", "45.1%", "18.6%", "-", "-", "-", "-", "-", "-", "-", "-", "-", "-", "-"],
+          ["统计期", "巨量引擎", "53.2万", "43.4%", "6,180", "39.1%", "86.1", "6.5%", "9.7%", "5.6", "8.3", "44.2%", "17.4%", "-3.3%", "-1.5pp", "-3.7%", "-0.8pp", "+0.5%", "-1.9pp", "-2.8pp", "-22.2%", "-23.1%", "-0.9pp", "-1.2pp"]
+        ]
+      }
+    },
+    {
+      "section_id": "channel_os_breakdown",
+      "section_type": "table",
+      "title": "五、分渠道分端数据",
+      "follow_global_tab": false,
+      "follow_channel_tag": false,
+      "visible": true,
+      "data": {
+        "fixed_caliber": "include_return_cost",
+        "columns": ["投放日期", "手游渠道", "操作系统", "消耗", "消耗占比", "转化数", "转化数占比", "转化成本", "ROI-1", "ROI-7", "LTV-1", "LTV-7", "新增率", "次留率", "消耗变化", "消耗占比变化", "转化数变化", "转化数占比变化", "转化成本变化", "ROI-1变化", "ROI-7变化", "LTV-1变化", "LTV-7变化", "新增率变化", "次留率变化"],
+        "rows": [
+          ["统计期", "巨量引擎", "iOS", "19.8万", "16.2%", "2,205", "14.0%", "89.8", "5.8%", "8.6%", "5.2", "7.8", "42.1%", "18.0%", "-5.0%", "-0.8pp", "-4.5%", "-0.6pp", "-0.5%", "-1.6pp", "-2.1pp", "-19.0%", "-20.4%", "-1.2pp", "-0.9pp"],
+          ["统计期", "巨量引擎", "安卓", "33.4万", "27.2%", "3,975", "25.1%", "84.0", "6.9%", "10.3%", "5.8", "8.6", "45.4%", "17.0%", "-2.2%", "-0.7pp", "-3.3%", "-0.2pp", "+1.1%", "-2.0pp", "-3.2pp", "-23.7%", "-24.6%", "-0.7pp", "-1.5pp"]
+        ]
+      }
+    },
+    {
+      "section_id": "channel_tabs",
+      "section_type": "channel_tab_group",
+      "title": "六、渠道切换页",
+      "follow_global_tab": false,
+      "follow_channel_tag": false,
+      "visible": true,
+      "data": {
+        "channels": [
+          { "key": "oe", "label": "巨量引擎", "table_count": 11 },
+          { "key": "tx", "label": "广点通", "table_count": 11 },
+          { "key": "ks", "label": "快手", "table_count": 11 },
+          { "key": "bilibili", "label": "Bilibili", "table_count": 11 }
+        ]
+      }
+    },
+    {
+      "section_id": "future_module_1",
+      "section_type": "module_placeholder",
+      "title": "待定模块一",
+      "follow_global_tab": false,
+      "follow_channel_tag": false,
+      "visible": false,
+      "data": {}
+    },
+    {
+      "section_id": "future_module_2",
+      "section_type": "module_placeholder",
+      "title": "待定模块二",
+      "follow_global_tab": false,
+      "follow_channel_tag": false,
+      "visible": false,
+      "data": {}
+    }
+  ]
+}

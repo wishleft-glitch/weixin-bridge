@@ -1,0 +1,267 @@
+{
+  "source_format": "shark_raw_bundle",
+  "meta": {
+    "generated_at": "2026-04-10T11:00:00+08:00"
+  },
+  "inputs": {
+    "project": "P001",
+    "dept": 1,
+    "client_types": [],
+    "report_range": {
+      "since": "2026-04-08",
+      "until": "2026-04-08",
+      "label": "2026/4/8"
+    },
+    "compare_range": {
+      "since": "2026-04-01",
+      "until": "2026-04-07",
+      "label": "2026/4/1-2026/4/7"
+    }
+  },
+  "shark": {
+    "overall_report": {
+      "code": 0,
+      "data": [
+        {
+          "cost": 1113000,
+          "return_cost": 82000,
+          "total_device": 15322,
+          "total_pay_amount_1": 812490,
+          "rt_new_device": 9193
+        }
+      ]
+    },
+    "overall_compare": {
+      "code": 0,
+      "data": [
+        {
+          "cost": 1159375,
+          "return_cost": 109000,
+          "total_device": 16147,
+          "total_pay_amount_1": 1123450,
+          "rt_new_device": 9484
+        }
+      ]
+    },
+    "category_3rd_report": {
+      "code": 0,
+      "data": [
+        {
+          "category_3rd": "A+",
+          "cost": 186000,
+          "return_cost": 29000,
+          "total_device": 3908,
+          "total_pay_amount_1": 189720,
+          "rt_new_device": 102,
+          "total_retain_num_2": 63
+        },
+        {
+          "category_3rd": "效果买量",
+          "cost": 927000,
+          "return_cost": 61000,
+          "total_device": 11414,
+          "total_pay_amount_1": 621090,
+          "rt_new_device": 5000,
+          "total_retain_num_2": 2009
+        }
+      ]
+    },
+    "category_3rd_compare": {
+      "code": 0,
+      "data": [
+        {
+          "category_3rd": "A+",
+          "cost": 192000,
+          "return_cost": 31000,
+          "total_device": 4294,
+          "total_pay_amount_1": 263040,
+          "rt_new_device": 129,
+          "total_retain_num_2": 81
+        },
+        {
+          "category_3rd": "效果买量",
+          "cost": 967000,
+          "return_cost": 58000,
+          "total_device": 11848,
+          "total_pay_amount_1": 860630,
+          "rt_new_device": 5343,
+          "total_retain_num_2": 2227
+        }
+      ]
+    },
+    "delivery_platform_report": {
+      "code": 0,
+      "data": [
+        {
+          "delivery_platform": "iOS",
+          "cost": 357000,
+          "return_cost": 0,
+          "total_device": 3952,
+          "total_pay_amount_1": 217000,
+          "total_pay_amount_7": 319000,
+          "rt_new_device": 1581,
+          "total_retain_num_2": 731
+        },
+        {
+          "delivery_platform": "安卓",
+          "cost": 631000,
+          "return_cost": 0,
+          "total_device": 7462,
+          "total_pay_amount_1": 404090,
+          "total_pay_amount_7": 614200,
+          "rt_new_device": 3419,
+          "total_retain_num_2": 1278
+        }
+      ]
+    },
+    "delivery_platform_compare": {
+      "code": 0,
+      "data": [
+        {
+          "delivery_platform": "iOS",
+          "cost": 381000,
+          "return_cost": 0,
+          "total_device": 4096,
+          "total_pay_amount_1": 274320,
+          "total_pay_amount_7": 406000,
+          "rt_new_device": 1700,
+          "total_retain_num_2": 823
+        },
+        {
+          "delivery_platform": "安卓",
+          "cost": 644000,
+          "return_cost": 0,
+          "total_device": 7752,
+          "total_pay_amount_1": 586310,
+          "total_pay_amount_7": 888000,
+          "rt_new_device": 3634,
+          "total_retain_num_2": 1404
+        }
+      ]
+    },
+    "channel_report": {
+      "code": 0,
+      "data": [
+        {
+          "channel": "巨量引擎",
+          "cost": 532000,
+          "return_cost": 0,
+          "total_device": 6180,
+          "total_pay_amount_1": 345800,
+          "total_pay_amount_7": 516000,
+          "rt_new_device": 2732,
+          "total_retain_num_2": 1075
+        },
+        {
+          "channel": "广点通",
+          "cost": 287000,
+          "return_cost": 0,
+          "total_device": 3574,
+          "total_pay_amount_1": 180400,
+          "total_pay_amount_7": 258000,
+          "rt_new_device": 1716,
+          "total_retain_num_2": 612
+        },
+        {
+          "channel": "快手",
+          "cost": 169000,
+          "return_cost": 0,
+          "total_device": 1660,
+          "total_pay_amount_1": 94890,
+          "total_pay_amount_7": 121000,
+          "rt_new_device": 828,
+          "total_retain_num_2": 322
+        }
+      ]
+    },
+    "channel_compare": {
+      "code": 0,
+      "data": [
+        {
+          "channel": "巨量引擎",
+          "cost": 550000,
+          "return_cost": 0,
+          "total_device": 6420,
+          "total_pay_amount_1": 462000,
+          "total_pay_amount_7": 687000,
+          "rt_new_device": 2895,
+          "total_retain_num_2": 1194
+        },
+        {
+          "channel": "广点通",
+          "cost": 301000,
+          "return_cost": 0,
+          "total_device": 3715,
+          "total_pay_amount_1": 246000,
+          "total_pay_amount_7": 360000,
+          "rt_new_device": 1815,
+          "total_retain_num_2": 676
+        },
+        {
+          "channel": "快手",
+          "cost": 174000,
+          "return_cost": 0,
+          "total_device": 1710,
+          "total_pay_amount_1": 152630,
+          "total_pay_amount_7": 218000,
+          "rt_new_device": 633,
+          "total_retain_num_2": 357
+        }
+      ]
+    },
+    "channel_platform_report": {
+      "code": 0,
+      "data": [
+        {
+          "channel": "巨量引擎",
+          "delivery_platform": "iOS",
+          "cost": 198000,
+          "return_cost": 0,
+          "total_device": 2205,
+          "total_pay_amount_1": 127890,
+          "total_pay_amount_7": 189000,
+          "rt_new_device": 928,
+          "total_retain_num_2": 397
+        },
+        {
+          "channel": "巨量引擎",
+          "delivery_platform": "安卓",
+          "cost": 334000,
+          "return_cost": 0,
+          "total_device": 3975,
+          "total_pay_amount_1": 217910,
+          "total_pay_amount_7": 327000,
+          "rt_new_device": 1804,
+          "total_retain_num_2": 678
+        }
+      ]
+    },
+    "channel_platform_compare": {
+      "code": 0,
+      "data": [
+        {
+          "channel": "巨量引擎",
+          "delivery_platform": "iOS",
+          "cost": 208000,
+          "return_cost": 0,
+          "total_device": 2309,
+          "total_pay_amount_1": 167640,
+          "total_pay_amount_7": 237000,
+          "rt_new_device": 999,
+          "total_retain_num_2": 436
+        },
+        {
+          "channel": "巨量引擎",
+          "delivery_platform": "安卓",
+          "cost": 342000,
+          "return_cost": 0,
+          "total_device": 4111,
+          "total_pay_amount_1": 294360,
+          "total_pay_amount_7": 450000,
+          "rt_new_device": 1896,
+          "total_retain_num_2": 758
+        }
+      ]
+    }
+  }
+}

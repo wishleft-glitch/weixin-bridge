@@ -1,4 +1,4 @@
 interface:
-  display_name: "Weixin Bridge"
-  short_description: "Send WeChat messages and recover the local bridge."
-  default_prompt: "Use $weixin-bridge to send a WeChat notification or recover the local WeChat bridge on this machine."
+  display_name: "Two-Date Channel Report"
+  short_description: "Build, validate, debug, and export two-period channel reports"
+  default_prompt: "Use $two-date-channel-report to fetch, build, validate, debug, and export this two-period marketing channel report."
